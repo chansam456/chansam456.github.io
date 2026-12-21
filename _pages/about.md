@@ -2,13 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: 
+subtitle:
 
 profile:
   align: left
   image: sam_prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: 
+  more_info:
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -31,7 +31,7 @@ teaching:
 
 Hi! I am an undergraduate in Computer Science & Engineering at the University of Washington. I am currently the Executive Director of [TEDxUofW](https://tedxatuofw.org/) and I lead the tech, video, and photo subteams. Our [talks](https://www.youtube.com/watch?v=on1L_jblaw8) received over 1.5 million views in 2026. We are currently building ML systems to accelerate event media post-processing for our 2027 conference.
 
-Previously, I worked on robotics within the Molmospaces ecosystem at the [Allen Insitute for AI](https://allenai.org/) as a student collaborator, developing retrieval-based imitation learning methods. Next autumn, I will be joining the [YSEP Visiting Researcher Program](https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/ysep) at the [Tokyo Institute of Science and Technology](https://www.titech.ac.jp/). 
+Previously, I worked on robotics within the Molmospaces ecosystem at the [Allen Insitute for AI](https://allenai.org/) as a student collaborator, developing retrieval-based imitation learning methods. Next autumn, I will be joining the [YSEP Visiting Researcher Program](https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/ysep) at the [Tokyo Institute of Science and Technology](https://www.titech.ac.jp/).
 
 Some of my current interests include:
 
