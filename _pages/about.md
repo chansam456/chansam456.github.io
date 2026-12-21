@@ -2,18 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: 
 
 profile:
-  align: right
-  image: prof_pic.jpg
+  align: left
+  image: sam_prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  more_info: 
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -25,10 +22,48 @@ latest_posts:
   enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
+teaching:
+  enabled: true
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi! I am an undergraduate in Computer Science & Engineering at the University of Washington. I am currently the Executive Director of [TEDxUofW](https://tedxatuofw.org/) and I lead the tech, video, and photo subteams. Our [talks](https://www.youtube.com/watch?v=on1L_jblaw8) received over 1.5 million views in 2026. We are currently building ML systems to accelerate event media post-processing for our 2027 conference.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Previously, I worked on robotics within the Molmospaces ecosystem at the [Allen Insitute for AI](https://allenai.org/) as a student collaborator, developing retrieval-based imitation learning methods. Next autumn, I will be joining the [YSEP Visiting Researcher Program](https://www.titech.ac.jp/english/international-student-exchange/prospective-students/non-degree/ysep) at the [Tokyo Institute of Science and Technology](https://www.titech.ac.jp/). 
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Some of my current interests include:
+
+<style>
+  .post article ul {
+    display: flow-root;
+    padding-inline-start: 1.25rem;
+  }
+</style>
+
+<ul>
+  <li><strong>Reinforcement Learning</strong> and <strong>Post-training</strong> — exploring how verifiable rewards and feedback from humans and AI systems shape what language models learn.</li>
+  <li><strong>Personalization</strong> and <strong>Prose</strong> — teaching models to become better collaborators and communicators to accelerate understanding in addition to output.</li>
+</ul>
+
+{% if page.teaching.enabled and site.teachings.size > 0 %}
+{% assign courses = site.teachings | sort: "completion_month" | reverse %}
+{% assign course_limit = page.teaching.limit | default: courses.size %}
+
+  <div class="clearfix" style="clear: both;">
+    <h2>teaching</h2>
+    <div{% if page.teaching.scrollable %} style="max-height: 12rem; overflow-y: auto;"{% endif %}>
+      <table class="table table-sm table-borderless">
+        <tbody>
+          {% for course in courses limit: course_limit %}
+            <tr>
+              <th scope="row" class="text-nowrap">{{ course.term | escape }}</th>
+              <td><a href="{{ course.website | escape }}">{{ course.title | escape }}</a> · {{ course.role | escape }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+{% endif %}
