@@ -8,7 +8,7 @@ nav_order: 6
 calendar: true
 ---
 
-I believe that education has been a core part of my life and I have been fortunate to have been supported by many great teachers, advisors, and professors up to this point. Through my teaching roles, I hope to give back by instilling the same love for learning in others, too.
+Much of my love for learning comes from the people who taught me. I've been fortunate to have teachers, advisors, and professors who took supported my learning and encouraged my curiosity. I hope to give my students that same experience and inspire them to pass it on to others.
 
 {% assign courses = site.teachings | sort: "completion_month" | reverse %}
 {% assign sections = 'uw,grc,other' | split: ',' %}
