@@ -44,7 +44,7 @@ Some of my current interests include:
 
 <ul>
   <li><strong>Reinforcement Learning</strong> and <strong>Post-training</strong> — exploring how verifiable rewards and feedback from humans and AI systems shape what models learn.</li>
-  <li><strong>Personalization</strong> and <strong>Prose</strong> — teaching models to become better collaborators and communicators to accelerate understanding in addition to output.</li>
+  <li><strong>Personalization</strong> and <strong>Communication</strong> — teaching models to become better collaborators, communicators, and team players to accelerate understanding in addition to output.</li>
 </ul>
 
 {% if page.teaching.enabled and site.teachings.size > 0 %}
