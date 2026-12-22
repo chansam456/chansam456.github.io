@@ -1,0 +1,281 @@
+# Heights in mm, rounded to the nearest mm. Widths are approximate mm.
+# 2034 — https://www.thenile.com.au/books/james-stavridis/2034/9781984881274
+"9781984881274":
+  height: 203
+  width: 23
+  paper: "162b43"
+  ink: "fff4db"
+  accent: "e95437"
+  type: bold
+# ascent — https://aspen.greenvillelibrary.org/Record/264307?page=1&recordIndex=13&referred=resultIndex&searchId=176809500
+"9780544867598":
+  height: 220
+  width: 22
+  paper: "e1eef4"
+  ink: "173046"
+  accent: "3b809c"
+  type: serif
+# awe — https://www.zvab.com/products/isbn/9781984879707
+"9781984879707":
+  height: 210
+  width: 18
+  paper: "faf4e4"
+  ink: "102f52"
+  accent: "f69735"
+  type: serif
+# bad asians — https://oldhauntsbookshop.com/p/bad-asians-a-novel
+"9781250363626":
+  height: 235
+  width: 25
+  paper: "ed5746"
+  ink: "25191a"
+  accent: "f7c5bc"
+  type: bold
+# born a crime — https://www.penguinrandomhouse.com/books/537515/born-a-crime-by-trevor-noah/9780399588198/
+"9780399588198":
+  height: 203
+  width: 17
+  paper: "f5e7c7"
+  ink: "202325"
+  accent: "e59236"
+  type: bold
+# deep reinforcement learning hands on — https://www.thenile.com.au/books/maxim-lapan/deep-reinforcement-learning-hands-on/9781835882702
+"9781835882702":
+  height: 235
+  width: 36
+  paper: "222932"
+  ink: "ffffff"
+  accent: "f68a27"
+  type: technical
+# dont even think about it — https://www.yes24.com/product/goods/14345870
+"9781632861023":
+  height: 208
+  width: 19
+  paper: "f8efdb"
+  ink: "222321"
+  accent: "e2462f"
+  type: bold
+# dry — https://www.hpb.com/dry/P-14196523-USED.html
+"9781481481960":
+  height: 216
+  width: 33
+  paper: "bb4931"
+  ink: "fff7d9"
+  accent: "392523"
+  type: bold
+# everyone in my family has killed someone — https://bookshop.org/p/books/everyone-in-my-family-has-killed-someone-a-novel-benjamin-stevenson/820da91a518ad8b7?aid=108554&ean=9780063279032&listref=big-dumb-murder-mystery-idiot
+"9780063279032":
+  height: 203
+  width: 25
+  paper: "f4c03b"
+  ink: "201e19"
+  accent: "c03929"
+  type: serif
+# exiles — https://www.bookdelivery.com/au-en/book-exiles-a-novel/9781250235350/p/54372610
+"9781250235350":
+  height: 236
+  width: 36
+  paper: "243637"
+  ink: "f8e5b5"
+  accent: "eab263"
+  type: serif
+# feature engineering for machine learning — https://www.yes24.com/Product/goods/32313249
+"9781491953242":
+  height: 231
+  width: 10
+  paper: "fafafa"
+  ink: "222222"
+  accent: "965488"
+  type: technical
+# four treasures of the sky — https://www.thriftbooks.com/w/five-chinese-hanged-in-idaho_jenny-tinghui-zhang/27400117/
+"9781250811783":
+  height: 244
+  width: 28
+  paper: "972a24"
+  ink: "fbe8b9"
+  accent: "f3b166"
+  type: serif
+# going zero — https://www.michaelsbund.de/product/9781529090215-going-zero.html
+"9781529090215":
+  height: 239
+  width: 33
+  paper: "132331"
+  ink: "f4fbff"
+  accent: "46c9da"
+  type: technical
+# how the world really works — https://www.target.com/p/-/A-94272334
+"9780593297063":
+  height: 238
+  width: 29
+  paper: "194d78"
+  ink: "ffffff"
+  accent: "a7d2e2"
+  type: bold
+# into the wild — https://www.target.com/p/-/A-52591233
+"9780385486804":
+  height: 203
+  width: 15
+  paper: "e1e7ed"
+  ink: "1c3146"
+  accent: "547089"
+  type: serif
+# letters to a young scientist — https://avenuebookstore.com.au/p/science-natural-history-letters-to-a-young-scientist--4
+"9780871403858":
+  height: 185
+  width: 16
+  paper: "f6ecd3"
+  ink: "292616"
+  accent: "91a362"
+  type: serif
+# master class — https://booksrun.com/9780440000839-master-class
+"9780440000839":
+  height: 236
+  width: 29
+  paper: "e9d7ab"
+  ink: "33251e"
+  accent: "a32129"
+  type: serif
+# no worries — https://charlieschapters.co.uk/no-worries-how-to-live-a-stress-free-financial-life/
+"9781804090558":
+  height: 216
+  width: 19
+  paper: "f0c44c"
+  ink: "25201c"
+  accent: "fff0b3"
+  type: bold
+# overkill — https://www.abebooks.co.uk/servlet/SearchResults?isbn=9780062947505
+"9780062947505":
+  height: 203
+  width: 19
+  paper: "f9f6ed"
+  ink: "192425"
+  accent: "d24232"
+  type: bold
+# something doesnt add up — https://www.thriftbooks.com/w/something-doesnt-add-up-surviving-statistics-in-a-number-mad-world_paul-goodwin/28525059/
+"9781788162593":
+  height: 196
+  width: 18
+  paper: "177983"
+  ink: "fdf6e4"
+  accent: "f7bd47"
+  type: technical
+# sources of power — https://touchebooks.com/sources-of-power-20th-anniversary-edition-how-people-make-decisions-gary-a-klein/
+"9780262534291":
+  height: 226
+  width: 20
+  paper: "263953"
+  ink: "ffffff"
+  accent: "83c1d0"
+  type: serif
+# the age of ai (hardcover 9780316273800 for ebook) — https://www.ebay.com/itm/316103412656
+"9780316274104":
+  height: 244
+  width: 32
+  paper: "16181d"
+  ink: "f6f3ed"
+  accent: "d14f3f"
+  type: serif
+# the anxious generation — https://www.christianbook.com/generation-rewiring-childhood-causing-epidemic-illness/9780593655030/pd/655031?event=CBMON1
+"9780593655030":
+  height: 242
+  width: 33
+  paper: "f8f5ea"
+  ink: "19334a"
+  accent: "51a1c8"
+  type: bold
+# the end of average — https://www.ebay.com/itm/117163724081
+"9780062358363":
+  height: 229
+  width: 23
+  paper: "e85b3d"
+  ink: "19191d"
+  accent: "f8deb5"
+  type: bold
+# the glass castle — https://bookwire.bowker.com/book/USA/The-Glass-Castle-9780743247542-Jeannette-Walls-7927840
+"9780743247542":
+  height: 203
+  width: 20
+  paper: "f9f9f5"
+  ink: "292727"
+  accent: "99978e"
+  type: serif
+# the great gatsby — https://www.betterworldbooks.com/product/detail/the-great-gatsby-the-only-authorized-edition-9780743273565/ebook
+"9780743273565":
+  height: 203
+  width: 15
+  paper: "12366d"
+  ink: "fce5a6"
+  accent: "e78b3e"
+  type: serif
+# the monsoon diaries — https://www.ebay.com/itm/287551166456
+"9780785291756":
+  height: 236
+  width: 20
+  paper: "0d6370"
+  ink: "fff5dd"
+  accent: "f8ad58"
+  type: serif
+# the three body problem — https://www.brownsbfs.co.uk/Product/Liu-Cixin/The-Three-Body-Problem/9780765382030
+"9780765382030":
+  height: 234
+  width: 30
+  paper: "202e32"
+  ink: "e6e2cd"
+  accent: "d35c32"
+  type: serif
+# the trading game — https://www.thenile.com.au/books/gary-stevenson/the-trading-game/9780593727232
+"9780593727232":
+  height: 203
+  width: 19
+  paper: "8ecac4"
+  ink: "192726"
+  accent: "f55b3a"
+  type: bold
+# there is no good card for this — https://agendabookshop.com/products/there-is-no-good-card-for-this-what-to-say-and-do-when-life-is-scary-awful-and-unfair-to-people-you-love
+"9780062469991":
+  height: 203
+  width: 23
+  paper: "ffdf99"
+  ink: "432732"
+  accent: "f07360"
+  type: serif
+# unbound — https://www.thriftbooks.com/w/unbound_neal-shusterman_terry-black/9758522/
+"9781481457248":
+  height: 208
+  width: 25
+  paper: "25232a"
+  ink: "f6eff1"
+  accent: "af4562"
+  type: bold
+# unbowed — https://kibangabooks.com/books/unbowed-a-memoir-by-maathai-wangari/
+"9780307275202":
+  height: 204
+  width: 21
+  paper: "f7edcc"
+  ink: "263821"
+  accent: "83a653"
+  type: serif
+# upgrade — https://prhinternationalsales.com/book/?isbn=9780593157527
+"9780593157527":
+  height: 203
+  width: 20
+  paper: "13151a"
+  ink: "f5f7f5"
+  accent: "e23e37"
+  type: technical
+# want — https://shop.bookcow.com.au/p/want
+"9781481489232":
+  height: 210
+  width: 33
+  paper: "35576a"
+  ink: "ffffff"
+  accent: "75c4bc"
+  type: bold
+# who gets in and why — https://www.faire.com/product/p_qdm6xac3cg
+"9781982116293":
+  height: 229
+  width: 25
+  paper: "f3f1e8"
+  ink: "1c2e43"
+  accent: "ce463e"
+  type: bold

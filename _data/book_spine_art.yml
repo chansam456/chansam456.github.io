@@ -1,0 +1,651 @@
+# Inline SVG artwork in millimeters, keyed by edition ISBN. __COVER__ resolves to the original front image.
+
+# awe
+"9781984879707": |-
+  <defs>
+  <linearGradient id="s00">
+  <stop stop-opacity=".35"/>
+  <stop offset=".1" stop-color="white" stop-opacity=".2"/>
+  <stop offset=".42" stop-opacity="0"/>
+  <stop offset=".85" stop-opacity=".04"/>
+  <stop offset="1" stop-opacity=".35"/>
+  </linearGradient>
+  </defs>
+  <linearGradient id="skys00" x2="0" y2="1">
+  <stop stop-color="#0d1b30"/>
+  <stop offset=".43" stop-color="#204761"/>
+  <stop offset=".78" stop-color="#137364"/>
+  <stop offset="1" stop-color="#093e32"/>
+  </linearGradient>
+  <rect y="0" width="18" height="210" fill="url(#skys00)"/>
+  <text transform="translate(9 49) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fffaf1" font-weight="700" font-size="13" letter-spacing="-.025em" text-rendering="geometricPrecision">AWE</text>
+  <text transform="translate(9 99) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fffaf1" font-weight="600" font-size="5" letter-spacing=".015em" text-rendering="geometricPrecision">Dacher Keltner</text>
+  <rect width="100%" height="100%" opacity="0" fill="url(#s00)"/>
+
+# 2034
+"9781984881274": |-
+  <defs>
+  <linearGradient id="s11">
+  <stop stop-opacity=".35"/>
+  <stop offset=".1" stop-color="white" stop-opacity=".2"/>
+  <stop offset=".42" stop-opacity="0"/>
+  <stop offset=".85" stop-opacity=".04"/>
+  <stop offset="1" stop-opacity=".35"/>
+  </linearGradient>
+  </defs>
+  <rect y="0" width="23" height="203" fill="#14202b"/>
+  <rect y="148" width="23" height="55" fill="#f6561b"/>
+  <text text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800" font-size="19" fill="#fffaf1">
+  <tspan x="11.5" y="28">2</tspan>
+  <tspan x="11.5" y="45">0</tspan>
+  <tspan x="11.5" y="62">3</tspan>
+  <tspan x="11.5" y="79">4</tspan></text>
+  <text transform="translate(11.5 118) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fffaf1" font-weight="700" font-size="4.6" letter-spacing=".015em" text-rendering="geometricPrecision">ACKERMAN</text>
+  <text transform="translate(11.5 174) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fffaf1" font-weight="700" font-size="4.6" letter-spacing=".015em" text-rendering="geometricPrecision">STAVRIDIS</text>
+  <rect width="100%" height="100%" opacity="0.18" fill="url(#s11)"/>
+
+# feature_engineering_for_machine_learning
+"9781491953242": |-
+  <defs>
+  <linearGradient id="s21">
+  <stop stop-opacity=".35"/>
+  <stop offset=".1" stop-color="white" stop-opacity=".2"/>
+  <stop offset=".42" stop-opacity="0"/>
+  <stop offset=".85" stop-opacity=".04"/>
+  <stop offset="1" stop-opacity=".35"/>
+  </linearGradient>
+  </defs>
+  <rect y="0" width="10" height="231" fill="#fffaf1"/>
+  <rect y="0" width="10" height="26" fill="#cf1839"/>
+  <text transform="translate(5 13) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#fffaf1" font-weight="700" font-size="4.4" letter-spacing=".015em" text-rendering="geometricPrecision">O’REILLY</text>
+  <g transform="translate(0 31)" fill="#302f2b">
+  <path d="M1 0L5 2 9 0 8 4Q10 12 5 12Q0 11 2 4Z"/>
+  <circle cx="3.5" cy="4" r="1.4" fill="white"/>
+  <circle cx="6.5" cy="4" r="1.4" fill="white"/>
+  <circle cx="3.6" cy="4" r=".65"/>
+  <circle cx="6.4" cy="4" r=".65"/>
+  <path fill="none" stroke="white" stroke-width=".5" d="M3 7L5 8 7 7M3 9L5 10 7 9"/>
+  </g>
+  <rect y="48" width="10" height="134" fill="#fffaf1"/>
+  <text transform="translate(5 115) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14202b" font-weight="600" font-size="5.5" letter-spacing=".015em" text-rendering="geometricPrecision">Feature Engineering for Machine Learning</text>
+  <text transform="translate(5 206) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14202b" font-weight="500" font-size="4.4" letter-spacing=".015em" text-rendering="geometricPrecision">Zheng &amp; Casari</text>
+  <rect width="100%" height="100%" opacity="0.18" fill="url(#s21)"/>
+
+# ascent
+"9780544867598": |-
+  <rect y="0" width="22" height="220" fill="#132535"/>
+  <rect width="22" height="67" fill="#b6d2de"/>
+  <circle cx="6" cy="19" r="4" fill="#fff3dc"/>
+  <path fill="#f2f7f8" d="M0 52L6 41 9 44 15 24 22 40V69H0Z"/>
+  <path fill="#668696" d="M0 63L6 41 9 54 15 24 17 39 22 43V72H0Z"/>
+  <path fill="#34556a" d="M0 81L7 55 10 62 17 39 22 59V86H0Z"/>
+  <path fill="#132535" d="M0 65L9 78 22 58V93H0Z"/>
+  <path stroke="#ffb072" stroke-dasharray="1 2" fill="none" d="M10 93L14 79 9 75 15 67 11 60 16 46"/>
+  <text transform="translate(11 139) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" data-fit="65" font-weight="800" fill="#ffdaae">ASCENT</text>
+  <text transform="translate(11 193) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="44" font-weight="500" fill="#fff3dc">Roland Smith</text>
+
+# dry
+"9781481481960": |-
+  <linearGradient id="dry-heat" x2="0" y2="1">
+  <stop stop-color="#d83812"/>
+  <stop offset=".43" stop-color="#ed5320"/>
+  <stop offset=".73" stop-color="#c52d12"/>
+  <stop offset="1" stop-color="#64110e"/>
+  </linearGradient>
+  <rect width="33" height="216" fill="url(#dry-heat)"/>
+  <text transform="translate(16.5 48) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="900" font-size="30" letter-spacing="2" fill="#ffddbe">DRY</text>
+  <circle cx="16.5" cy="113" r="13" fill="#ffddbe"/>
+  <path d="M-1 112 C11 103 18 122 34 110" stroke="#db401a" stroke-width="2.5" fill="none"/>
+  <path d="M-1 115.6 C11 107.8 18 125 34 113.6" stroke="#db401a" stroke-width="2.31" fill="none"/>
+  <path d="M-1 119.2 C11 112.6 18 128 34 117.2" stroke="#db401a" stroke-width="2.12" fill="none"/>
+  <path d="M-1 122.8 C11 117.4 18 131 34 120.8" stroke="#db401a" stroke-width="1.93" fill="none"/>
+  <path d="M-1 126.4 C11 122.2 18 134 34 124.4" stroke="#063b53" stroke-width="1.74" fill="none"/>
+  <path d="M-1 130 C11 127 18 137 34 128" stroke="#063b53" stroke-width="1.55" fill="none"/>
+  <path d="M-1 133.6 C11 131.8 18 140 34 131.6" stroke="#063b53" stroke-width="1.3599" fill="none"/>
+  <path d="M-1 137.2 C11 136.6 18 143 34 135.2" stroke="#063b53" stroke-width="1.17" fill="none"/>
+  <path d="M-1 140.8 C11 141.4 18 146 34 138.8" stroke="#063b53" stroke-width="0.98" fill="none"/>
+  <path d="M-1 144.4 C11 146.2 18 149 34 142.4" stroke="#063b53" stroke-width="0.79" fill="none"/>
+  <text transform="translate(20 182) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="500" font-size="4.35" letter-spacing="0.28" fill="#ffddbe">NEAL SHUSTERMAN</text>
+  <text transform="translate(13 182) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="500" font-size="4.35" letter-spacing="0.28" fill="#ffddbe">JARROD SHUSTERMAN</text>
+
+# bad_asians
+"9781250363626": |-
+  <rect y="0" width="25" height="235" fill="#ed8242"/>
+  <rect y="48" width="25" height="57" fill="#f7a1ad"/>
+  <rect y="105" width="25" height="69" fill="#548e48"/>
+  <rect y="174" width="25" height="61" fill="#93c6d3"/>
+  <g transform="translate(0 0)">
+  <path fill="#ff9fb2" d="M12.5 0H25V36H12.5Z"/>
+  <g stroke="#221a1c" stroke-width=".32" stroke-linejoin="round" fill="#f6b979">
+  <path d="M7 21L6.7 16 4 15.4Q3.5 15 3.9 13L4.1 10.7 5.6 8.2 9 8 10 20Z"/>
+  <path d="M16 20L17 14 19 8 21.5 8.4Q23.1 10 22.4 13.1L21.8 16 20.1 15.3 20.6 19Z"/>
+  </g>
+  <path fill="#42974a" d="M0 35V24Q0 21 3 20L8 17.5 12.5 21V35Z"/>
+  <path fill="#9dcfdb" d="M12.5 35V22L17 17 20.4 17.4Q25 19 25 23V35Z"/>
+  <path fill="#09090d" d="M4.4 10Q5 5 9 5Q12.1 5 12.1 10L12 19Q12.7 23 12.4 31L10.7 27 11 31Q8.4 24 8 18L7.1 13Q5.5 10 5.7 8Z
+                M16.3 15L14 11Q13.1 9 15 6.4Q17.2 4 20.8 6L22 5.7 21.5 6.8 22.8 7.4 21.6 7.7 20.9 11.7Q19.5 9 19.1 13L18 14.8Z"/>
+  <path fill="none" stroke="#301e19" stroke-width=".34" d="M4.6 10L3.8 9.5M6.7 12Q5.7 14 7.2 14M5.8 15.8L6.8 16.6M20.3 12Q19.6 11 19.7 13.3M20 15L19 17M16.5 15L16.2 17"/>
+  <path fill="#f7a1ad" d="M0 35H25V48H0Z"/>
+  </g>
+  <text transform="translate(12.5 104) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" data-fit="119" font-weight="900" fill="#101015">BAD ASIANS</text>
+  <text transform="translate(13.5 103) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" data-fit="119" font-weight="900" fill="#fffdf5">BAD ASIANS</text>
+  <text transform="translate(12.5 201) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" data-fit="54" font-weight="700" fill="#101015">LILLIAN LI</text>
+
+# born_a_crime
+"9780399588198": |-
+  <rect y="0" width="17" height="203" fill="#305299"/>
+  <text transform="translate(8.5 53) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" data-fit="91" font-weight="900" fill="#fffdf5">TREVOR NOAH</text>
+  <text transform="translate(8.5 131) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" data-fit="57" font-weight="800" fill="#ffda42">BORN A CRIME</text>
+  <g transform="translate(0 166)">
+  <circle cx="9" cy="13" r="6" fill="#ffd645"/>
+  <path fill="#151d30" d="M0 37V20H2V17H4V22H6V15H5V13H7V6H7.7V13H10V15H9V25H11V18H15V21H17V37Z"/>
+  <path stroke="#fcd765" stroke-dasharray="1 2" d="M3 23V32M13 19V31"/>
+  </g>
+
+# deep_reinforcement_learning_hands_on
+"9781835882702": |-
+  <rect y="0" width="36" height="235" fill="#302e2e"/>
+  <g transform="translate(0 0)">
+  <g fill="none" stroke="#498ac0">
+  <circle cx="-2" cy="0" r="9" stroke-width="0.55" stroke-dasharray="12 2 4 1"/>
+  <circle cx="-2" cy="0" r="15" stroke-width="0.55" stroke-dasharray="12 2 4 1"/>
+  <circle cx="-2" cy="0" r="21" stroke-width="0.55" stroke-dasharray="12 2 4 1"/>
+  <circle cx="-2" cy="0" r="27" stroke-width="1.4" stroke-dasharray="12 2 4 1"/>
+  <circle cx="-2" cy="0" r="33" stroke-width="0.55" stroke-dasharray="12 2 4 1"/>
+  <circle cx="-2" cy="0" r="39" stroke-width="0.55" stroke-dasharray="12 2 4 1"/>
+  </g>
+  <path stroke="#b7d9ee" stroke-width=".5" d="M1 3L33 36M0 2L35 12"/>
+  <circle cx="15" cy="17" r="2" fill="#e98639"/>
+  </g>
+  <text transform="translate(25 104) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" data-fit="118" font-weight="700" fill="#fffdf5">Deep Reinforcement</text>
+  <text transform="translate(10 104) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" data-fit="118" font-weight="700" fill="#fffdf5">Learning Hands-On</text>
+  <text transform="translate(18 185) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="34" font-weight="500" fill="#fffdf5">Maxim Lapan</text>
+  <text transform="translate(18 219) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" data-fit="24" font-weight="700" fill="#ef853c">Packt</text>
+
+# dont_even_think_about_it
+"9781632861023": |-
+  <rect y="0" width="19" height="208" fill="#09080a"/>
+  <text transform="translate(9.5 73) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" data-fit="130" font-weight="800" fill="#fffdf5">DON'T EVEN THINK ABOUT IT</text>
+  <rect y="146" width="19" height="1" fill="#bc4934"/>
+  <text transform="translate(9.5 177) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="48" font-weight="500" fill="#edb965">George Marshall</text>
+
+# everyone_in_my_family_has_killed_someone
+"9780063279032": |-
+  <rect y="0" width="25" height="203" fill="#de5038"/>
+  <rect y="13" width="25" height="177" fill="#fffdf5"/>
+  <text transform="translate(18 101.5) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" data-fit="163" font-weight="800" fill="#101015">EVERYONE IN MY FAMILY</text>
+  <text transform="translate(7 101.5) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" data-fit="163" font-weight="800" fill="#101015">HAS KILLED SOMEONE</text>
+
+# exiles
+"9781250235350": |-
+  <linearGradient id="fade-exiles" x2="0" y2="1">
+  <stop offset="0" stop-color="#7593b7"/>
+  <stop offset="0.25" stop-color="#c5d5ef"/>
+  <stop offset="0.5" stop-color="#fbe0b2"/>
+  <stop offset="0.75" stop-color="#170f0b"/>
+  <stop offset="1" stop-color="#100c09"/>
+  </linearGradient>
+  <rect y="0" width="36" height="236" fill="url(#fade-exiles)"/>
+  <text transform="translate(18 55) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" data-fit="96" font-weight="800" fill="#101015">JANE HARPER</text>
+  <g transform="translate(0 107)">
+  <circle cx="23" cy="23" r="15" fill="#ffba56"/>
+  <g stroke="#241d1b" fill="none">
+  <circle cx="23" cy="23" r="14"/>
+  <g transform="rotate(0 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(30 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(60 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(90 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(120 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(150 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(180 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(210 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(240 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(270 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(300 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <g transform="rotate(330 23 23)">
+  <path stroke-width=".45" d="M23 23V9"/>
+  <circle cx="23" cy="9" r="1.35" fill="#241d1b"/>
+  </g>
+  <path stroke-width="1.4" d="M16 43L23 22 30 43"/>
+  </g>
+  <path fill="#100c09" d="M0 21L4 32 9 29 15 37 36 34V44H0Z"/>
+  </g>
+  <rect y="150" width="36" height="86" fill="#100c09"/>
+  <text transform="translate(18 193) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" data-fit="71" font-weight="800" fill="#e1dad3">EXILES</text>
+
+# four_treasures_of_the_sky
+"9781250811783": |-
+  <rect width="100%" height="100%" fill="#09263c"/>
+  <path fill="#689c93" d="M0 174Q14 197 28 193V244H0Z"/>
+  <path fill="#4b8581" d="M0 201Q16 225 28 217V244H0Z"/>
+  <path fill="none" stroke="#09263c" stroke-width="1" d="M0 184Q12 204 28 201M0 193Q13 216 28 211M0 207Q14 221 28 217M0 246Q12 236 28 234"/>
+  <path fill="#eb6639" d="M6 13Q13 10 19 17L24 18 21 19 22 23 17 19Q9 20 6 13ZM12 13L16 10 17 14Z"/>
+  <circle cx="9" cy="14.5" r="0.65" fill="#102638"/>
+  <g transform="translate(10 105) rotate(90)">
+  <text x="0" y="0" fill="#f9e4ca" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="700" letter-spacing="0.25" text-anchor="middle">FOUR TREASURES OF THE SKY</text>
+  </g>
+  <g transform="translate(12 216) rotate(90)">
+  <text x="0" y="0" fill="#081f30" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="4.5" font-weight="700" letter-spacing="0" text-anchor="middle">Jenny Tinghui Zhang</text>
+  </g>
+
+# going_zero
+"9781529090215": |-
+  <rect y="0" width="33" height="239" fill="#f23c2b"/>
+  <text transform="translate(16.5 22) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="37" font-weight="500" fill="#101015">Anthony McCarten</text>
+  <g transform="translate(1 49) scale(1.2916)" fill="#101015">
+  <path d="M-5 12Q12 -7 29 12Q12 31 -5 12Z"/>
+  </g>
+  <circle cx="16.5" cy="64.5" r="9" fill="#fffdf5"/>
+  <circle cx="16.5" cy="64.5" r="7" fill="#101015"/>
+  <circle cx="16.5" cy="64.5" r="5" fill="#fffdf5"/>
+  <circle cx="16.5" cy="64.5" r="3" fill="#101015"/>
+  <circle cx="16.5" cy="64.5" r="1" fill="#f23c2b"/>
+  <text transform="translate(16.5 156) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="23" data-fit="134" font-weight="800" fill="#101015">GOING ZERO</text>
+
+# how_the_world_really_works
+"9780593297063": |-
+  <rect width="100%" height="100%" fill="#609ed0"/>
+  <path fill="#eb702f" d="M0 0H29V141L0 139Z"/>
+  <path fill="#ec4e44" d="M0 16H29V41H0ZM0 65L29 67V92L0 93Z"/>
+  <path fill="#dc525a" d="M0 115L29 116V141L0 139Z"/>
+  <path fill="#cc3468" opacity=".35" d="M0 0H14L4 141H0Z"/>
+  <path fill="#61afd8" d="M0 162H29V192L0 191Z"/>
+  <path fill="#803d88" d="M0 187Q17 187 29 192V221Q16 214 0 215Z"/>
+  <path fill="#27b6ce" d="M0 215Q16 214 29 221V238H0Z"/>
+  <path fill="none" stroke="#503f8a" opacity=".34" stroke-width="3" d="M3 238L4 189"/>
+  <path fill="none" stroke="#503f8a" opacity=".34" stroke-width="3" d="M10 238L13 189"/>
+  <path fill="none" stroke="#503f8a" opacity=".34" stroke-width="3" d="M17 238L22 189"/>
+  <path fill="none" stroke="#503f8a" opacity=".34" stroke-width="3" d="M24 238L31 189"/>
+  <g transform="translate(10 44) rotate(90)">
+  <text x="0" y="0" fill="#080913" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="-0.3" text-anchor="middle">Vaclav Smil</text>
+  </g>
+  <g transform="translate(11 133) rotate(90)">
+  <text x="0" y="0" fill="#080913" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.1" font-weight="800" letter-spacing="-0.16" text-anchor="middle">How the World Really Works</text>
+  </g>
+
+# into_the_wild
+"9780385486804": |-
+  <rect width="100%" height="100%" fill="#fff"/>
+  <path fill="#9290a6" d="M0 0H15V101H0Z"/>
+  <path fill="#69687a" d="M0 61L6 51 15 59V104H0Z"/>
+  <path fill="#25282a" d="M0 68L4 60 5 64 9 54 13 68 15 60V111H0Z"/>
+  <path fill="#384332" d="M0 103L15 100V111H0Z"/>
+  <defs>
+  <linearGradient id="bus-body" x2="0" y2="1">
+  <stop stop-color="#747d87"/>
+  <stop offset=".28" stop-color="#425870"/>
+  <stop offset=".75" stop-color="#2e435b"/>
+  <stop offset="1" stop-color="#172333"/>
+  </linearGradient>
+  </defs>
+  <path fill="url(#bus-body)" d="M15 77.4L5 78.2Q2.8 78.6 2.6 82L2 98H15Z"/>
+  <path fill="#a9a69b" d="M15 77.2L5 78Q3 78.4 3 80L15 79.4Z"/>
+  <path fill="#8992a1" d="M15 80.9L4 81.4V82L15 81.7Z"/>
+  <path fill="#19222a" d="M2 82H4V96H1.6Z"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 83h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 84.55h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 86.1h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 87.65h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 89.2h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 90.75h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 92.3h2"/>
+  <path stroke="#7c8080" stroke-width=".32" d="M2 93.85h2"/>
+  <circle cx="19" cy="101" r="9.4" fill="#12151a"/>
+  <circle cx="19" cy="101" r="6.5" fill="#343437"/>
+  <path fill="#344454" d="M3 97Q5 90.3 15 90.4V93Q10 94 9 100H3Z"/>
+  <path fill="none" stroke="#78828d" stroke-width=".65" d="M4 96Q6 91 15 90.7"/>
+  <path fill="#1b2228" stroke="#646970" stroke-width=".4" d="M.4 96H9V99H.4Z"/>
+  <circle cx="5.3" cy="89.4" r="2.1" fill="#202a37"/>
+  <circle cx="5.3" cy="89.4" r="1.45" fill="#b5b09a"/>
+  <path stroke="#626844" stroke-width=".42" d="M2 109L1 101M3 108L5 99M6 111L8 104M10 111L9 103M12 111L14 102M13 111L12 105"/>
+  <g transform="translate(5 28) rotate(90)">
+  <text x="0" y="0" fill="white" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.6" font-weight="700" letter-spacing="0" text-anchor="middle">Jon Krakauer</text>
+  </g>
+  <g transform="translate(4.5 158) rotate(90)">
+  <text x="0" y="0" fill="#212123" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="900" letter-spacing="-0.3" text-anchor="middle">INTO THE WILD</text>
+  </g>
+
+# letters_to_a_young_scientist
+"9780871403858": |-
+  <linearGradient id="fade-letters_to_a_young_scientist" x2="0" y2="1">
+  <stop offset="0" stop-color="#142912"/>
+  <stop offset="0.3333" stop-color="#38552c"/>
+  <stop offset="0.6666" stop-color="#12211b"/>
+  <stop offset="1" stop-color="#0a1015"/>
+  </linearGradient>
+  <rect y="0" width="16" height="185" fill="url(#fade-letters_to_a_young_scientist)"/>
+  <text transform="translate(8 27) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="41" font-weight="500" fill="#fffdf5">E. O. Wilson</text>
+  <g transform="translate(1.2800 50) scale(0.5599)" fill="#91ae63">
+  <path d="M1 23Q-1 2 23 1Q23 22 4 22L17 7Z"/>
+  </g>
+  <text transform="translate(8 122) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="10" data-fit="104" font-weight="800" fill="#fffdf5">LETTERS TO A YOUNG SCIENTIST</text>
+
+# master_class
+"9780440000839": |-
+  <linearGradient id="fade-master_class" x2="0" y2="1">
+  <stop offset="0" stop-color="#41973d"/>
+  <stop offset="0.5" stop-color="#9fc52d"/>
+  <stop offset="1" stop-color="#3b9d49"/>
+  </linearGradient>
+  <rect y="0" width="29" height="236" fill="url(#fade-master_class)"/>
+  <text transform="translate(14.5 65) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" data-fit="110" font-weight="800" fill="#101015">MASTER CLASS</text>
+  <svg y="123" width="29" height="46" viewBox="33 55 34 53.9310" overflow="hidden" style="mix-blend-mode:darken">
+  <defs>
+  <radialGradient id="edge-master_class">
+  <stop offset="70%" stop-color="white"/>
+  <stop offset="100%" stop-color="white" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="cut-master_class">
+  <rect x="33" y="55" width="34" height="53.9310" fill="url(#edge-master_class)"/>
+  </mask>
+  </defs>
+  <image href="__COVER__" width="100" height="150" preserveAspectRatio="xMidYMid slice" mask="url(#cut-master_class)"/>
+  </svg>
+  <text transform="translate(14.5 201) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" data-fit="57" font-weight="700" fill="#fffdf5">CHRISTINA DALCHER</text>
+
+# no_worries
+"9781804090558": |-
+  <rect y="0" width="19" height="216" fill="#61a874"/>
+  <text transform="translate(9.5 65) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="17" data-fit="103" font-weight="500" fill="#fffdf5">No Worries</text>
+  <g transform="translate(0 126) scale(0.7916)" fill="#101015">
+  <path d="M0 6H24V8H21L18 14H14L12 9L10 14H5L1 8H0Z"/>
+  </g>
+  <text transform="translate(9.5 180) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7" data-fit="52" font-weight="500" fill="#fffdf5">Jared Dillian</text>
+
+# overkill
+"9780062947505": |-
+  <linearGradient id="fade-overkill" x2="0" y2="1">
+  <stop offset="0" stop-color="#5bb4e3"/>
+  <stop offset="1" stop-color="#318dc1"/>
+  </linearGradient>
+  <rect y="0" width="19" height="203" fill="url(#fade-overkill)"/>
+  <text transform="translate(9.5 49) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" data-fit="81" font-weight="800" fill="#101015">Overkill</text>
+  <g transform="translate(0 103)">
+  <g transform="translate(9.5 10) rotate(32)">
+  <rect x="-4" y="-9" width="8" height="18" rx="4" fill="#fffcdf"/>
+  <path fill="#ed563d" d="M-4 0V-5A4 4 0 0 1 4 -5V0Z"/>
+  </g>
+  </g>
+  <text transform="translate(9.5 168) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="54" font-weight="500" fill="#101015">Paul A. Offit</text>
+
+# something_doesnt_add_up
+"9781788162593": |-
+  <rect width="100%" height="100%" fill="#fffef1"/>
+  <g font-style="italic">
+  <g transform="translate(6 57) rotate(90)">
+  <text x="0" y="0" fill="#d73532" font-family="Georgia, serif" font-size="7.6" font-weight="600" letter-spacing="-0.1" text-anchor="middle">Something Doesn’t Add Up</text>
+  </g>
+  </g>
+  <path d="M0 132L6 147 14 105 18 117" stroke="#df3938" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+  <circle cx="6" cy="147" r="1.7" fill="#df3938"/>
+  <circle cx="14" cy="105" r="1.6" fill="#df3938"/>
+  <g transform="translate(7 174) rotate(90)">
+  <text x="0" y="0" fill="#292626" font-family="Georgia, serif" font-size="5.7" font-weight="500" letter-spacing="0" text-anchor="middle">Paul Goodwin</text>
+  </g>
+
+# sources_of_power
+"9780262534291": |-
+  <rect y="0" width="20" height="226" fill="#fffdf7"/>
+  <rect y="10" width="20" height="123" fill="#637b96"/>
+  <text transform="translate(10 69) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="14" data-fit="108" font-weight="500" fill="#fffdf5">Sources of Power</text>
+  <text transform="translate(10 158) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="36" font-weight="500" fill="#101015">Gary Klein</text>
+  <g transform="translate(0 182)">
+  <circle cx="6" cy="20" r="6" fill="#f1b478"/>
+  <path fill="#132130" d="M12 4H14V7H17V9H14V13H17V16H9V13H12V9H9V7H12ZM10 18H16L15 21Q15 30 19 35H7Q11 30 11 21ZM6 36H20V39H6ZM0 40H20V44H0Z"/>
+  </g>
+
+# the_age_of_ai
+"9780316274104": |-
+  <linearGradient id="fade-the_age_of_ai" x2="0" y2="1">
+  <stop offset="0" stop-color="#b4a6c9"/>
+  <stop offset="0.5" stop-color="#97b0cb"/>
+  <stop offset="1" stop-color="#76c7c7"/>
+  </linearGradient>
+  <rect y="0" width="32" height="244" fill="url(#fade-the_age_of_ai)"/>
+  <text transform="translate(16 67) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" data-fit="107" font-weight="500" fill="#101015">The Age of AI</text>
+  <text transform="translate(16 177) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="107" font-weight="500" fill="#101015">Kissinger · Schmidt · Huttenlocher</text>
+
+# the_anxious_generation
+"9780593655030": |-
+  <linearGradient id="fade-the_anxious_generation" x2="0" y2="1">
+  <stop offset="0" stop-color="#241609"/>
+  <stop offset="0.3333" stop-color="#603814"/>
+  <stop offset="0.6666" stop-color="#ae6922"/>
+  <stop offset="1" stop-color="#ffce30"/>
+  </linearGradient>
+  <rect y="0" width="33" height="242" fill="url(#fade-the_anxious_generation)"/>
+  <text transform="translate(16.5 80) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" data-fit="144" font-weight="700" fill="#fffdf5">The Anxious Generation</text>
+  <g transform="translate(0 158)">
+  <g fill="#f6b420">
+  <circle cx="3" cy="4" r="2.3" opacity="0.5"/>
+  <circle cx="9.7" cy="4" r="2.65" opacity="0.95"/>
+  <circle cx="16.4" cy="4" r="3" opacity="0.8"/>
+  <circle cx="23.1" cy="4" r="2.3" opacity="0.65"/>
+  <circle cx="29.8" cy="4" r="2.65" opacity="0.5"/>
+  <circle cx="3" cy="11" r="2.65" opacity="0.65"/>
+  <circle cx="9.7" cy="11" r="3" opacity="0.5"/>
+  <circle cx="16.4" cy="11" r="2.3" opacity="0.95"/>
+  <circle cx="23.1" cy="11" r="2.65" opacity="0.8"/>
+  <circle cx="29.8" cy="11" r="3" opacity="0.65"/>
+  <circle cx="3" cy="18" r="3" opacity="0.8"/>
+  <circle cx="9.7" cy="18" r="2.3" opacity="0.65"/>
+  <circle cx="16.4" cy="18" r="2.65" opacity="0.5"/>
+  <circle cx="23.1" cy="18" r="3" opacity="0.95"/>
+  <circle cx="29.8" cy="18" r="2.3" opacity="0.8"/>
+  <circle cx="3" cy="25" r="2.3" opacity="0.95"/>
+  <circle cx="9.7" cy="25" r="2.65" opacity="0.8"/>
+  <circle cx="16.4" cy="25" r="3" opacity="0.65"/>
+  <circle cx="23.1" cy="25" r="2.3" opacity="0.5"/>
+  <circle cx="29.8" cy="25" r="2.65" opacity="0.95"/>
+  <circle cx="3" cy="32" r="2.65" opacity="0.5"/>
+  <circle cx="9.7" cy="32" r="3" opacity="0.95"/>
+  <circle cx="16.4" cy="32" r="2.3" opacity="0.8"/>
+  <circle cx="23.1" cy="32" r="2.65" opacity="0.65"/>
+  <circle cx="29.8" cy="32" r="3" opacity="0.5"/>
+  </g>
+  <g fill="#291908">
+  <circle cx="16.5" cy="17" r="3.8"/>
+  <path d="M10 31Q10 19 16.5 21Q23 19 23 31Z"/>
+  </g>
+  </g>
+  <text transform="translate(16.5 220) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="37" font-weight="500" fill="#101015">Jonathan Haidt</text>
+
+# the_end_of_average
+"9780062358363": |-
+  <linearGradient id="fade-the_end_of_average" x2="0" y2="1">
+  <stop offset="0" stop-color="#bacfe2"/>
+  <stop offset="0.3333" stop-color="#fff"/>
+  <stop offset="0.6666" stop-color="#fff"/>
+  <stop offset="1" stop-color="#bfd5e6"/>
+  </linearGradient>
+  <rect y="0" width="23" height="229" fill="url(#fade-the_end_of_average)"/>
+  <text transform="translate(11.5 85) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" data-fit="134" font-weight="800" fill="#40383b">THE END OF AVERAGE</text>
+  <rect y="166" width="23" height="1" fill="#a65644"/>
+  <text transform="translate(11.5 196) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7" data-fit="41" font-weight="500" fill="#101015">Todd Rose</text>
+
+# the_glass_castle
+"9780743247542": |-
+  <rect y="0" width="20" height="203" fill="#deeff0"/>
+  <rect y="0" width="20" height="4" fill="#101015"/>
+  <text transform="translate(10 61) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" data-fit="92" font-weight="800" fill="#101015">THE GLASS CASTLE</text>
+  <svg y="114" width="20" height="27" viewBox="32 49 36 48.6" overflow="hidden" style="mix-blend-mode:multiply">
+  <defs>
+  <radialGradient id="edge-the_glass_castle">
+  <stop offset="70%" stop-color="white"/>
+  <stop offset="100%" stop-color="white" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="cut-the_glass_castle">
+  <rect x="32" y="49" width="36" height="48.6" fill="url(#edge-the_glass_castle)"/>
+  </mask>
+  </defs>
+  <image href="__COVER__" width="100" height="150" preserveAspectRatio="xMidYMid slice" mask="url(#cut-the_glass_castle)"/>
+  </svg>
+  <text transform="translate(10 170) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="43" font-weight="500" fill="#101015">Jeannette Walls</text>
+  <rect y="199" width="20" height="4" fill="#101015"/>
+
+# the_great_gatsby
+"9780743273565": |-
+  <rect y="0" width="15" height="203" fill="#20365c"/>
+  <text transform="translate(7.5 27) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="42" font-weight="500" fill="#fffdf5">F. Scott Fitzgerald</text>
+  <text transform="translate(7.5 101) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="11" data-fit="92" font-weight="800" fill="#ff8352">THE GREAT GATSBY</text>
+  <g transform="translate(0 161)">
+  <path fill="#48669a" d="M0 42V21H3V16H6V26H8V12L10 5 12 12V20H15V42Z"/>
+  <path fill="#ef874d" d="M0 42V32H4V28H8V34H11V24H15V42Z"/>
+  <path stroke="#ffda72" stroke-width="1.4" stroke-dasharray="1.5 2" d="M10 15V29M5 30V41M13 26V41"/>
+  </g>
+
+# the_monsoon_diaries
+"9780785291756": |-
+  <linearGradient id="fade-the_monsoon_diaries" x2="0" y2="1">
+  <stop offset="0" stop-color="#a6c7dd"/>
+  <stop offset="0.3333" stop-color="#ca9883"/>
+  <stop offset="0.6666" stop-color="#985436"/>
+  <stop offset="1" stop-color="#322744"/>
+  </linearGradient>
+  <rect y="0" width="20" height="236" fill="url(#fade-the_monsoon_diaries)"/>
+  <text transform="translate(10 36) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="51" font-weight="500" fill="#101015">Calvin D. Sun</text>
+  <text transform="translate(10 150) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="15" data-fit="132" font-weight="600" fill="#fffdf5">The Monsoon Diaries</text>
+
+# the_three_body_problem
+"9780765382030": |-
+  <linearGradient id="fade-the_three_body_problem" x2="0" y2="1">
+  <stop offset="0" stop-color="#111e45"/>
+  <stop offset="0.5" stop-color="#324f90"/>
+  <stop offset="1" stop-color="#102740"/>
+  </linearGradient>
+  <rect y="0" width="30" height="234" fill="url(#fade-the_three_body_problem)"/>
+  <text transform="translate(15 32) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" data-fit="48" font-weight="700" fill="#fffdf5">CIXIN LIU</text>
+  <text transform="translate(15 126) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" data-fit="115" font-weight="800" fill="#c2d956">THE THREE-BODY PROBLEM</text>
+  <g transform="translate(0 192)">
+  <circle cx="6" cy="11" r="4" fill="#e5f4fb"/>
+  <circle cx="21" cy="5" r="2.4" fill="#fdde85"/>
+  <circle cx="25" cy="17" r="3" fill="#9dcbe9"/>
+  <path fill="#6296c7" d="M0 42L14 15 30 42Z"/>
+  <path fill="#102238" d="M14 15L16 42H30Z"/>
+  <path fill="#7eacc9" d="M0 42V37L30 40V42Z"/>
+  </g>
+
+# the_trading_game
+"9780593727232": |-
+  <rect y="0" width="19" height="203" fill="#14191a"/>
+  <text transform="translate(9.5 42) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" data-fit="68" font-weight="700" fill="#f16c37">GARY STEVENSON</text>
+  <text transform="translate(9.5 137) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" data-fit="111" font-weight="800" fill="#fffdf5">THE TRADING GAME</text>
+
+# there_is_no_good_card_for_this
+"9780062469991": |-
+  <rect y="0" width="23" height="203" fill="#f5ce42"/>
+  <rect y="18" width="23" height="120" fill="#ab6195"/>
+  <rect y="22" width="23" height="121" fill="#fffdf5"/>
+  <text transform="translate(11.5 82) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" data-fit="110" font-weight="800" fill="#101015">THERE IS NO GOOD CARD FOR THIS</text>
+  <text transform="translate(11.5 173) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="47" font-weight="700" fill="#101015">Crowe &amp; McDowell</text>
+
+# unbound
+"9781481457248": |-
+  <rect y="0" width="25" height="208" fill="#344486"/>
+  <g transform="translate(0 0)">
+  <path fill="#ffdf81" d="M4 0H24L12 17 17 28 3 47 8 27 4 18 10 9Z"/>
+  <path fill="#182356" d="M0 15L23 4 9 19 25 14 25 29 14 37 21 22 0 31Z"/>
+  </g>
+  <text transform="translate(12.5 102) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" data-fit="88" font-weight="500" fill="#fffdf5">UnBound</text>
+  <text transform="translate(12.5 174) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6" data-fit="49" font-weight="500" fill="#ffdf81">Neal Shusterman</text>
+
+# unbowed
+"9780307275202": |-
+  <rect y="0" width="21" height="204" fill="#f9e7c1"/>
+  <g transform="translate(0 7)">
+  <path fill="#80502b" d="M8 42L10 21 3 14 11 19 17 11 12 22 13 42Z"/>
+  <g fill="#69773d">
+  <circle cx="6" cy="13" r="6"/>
+  <circle cx="13" cy="9" r="7"/>
+  <circle cx="16" cy="16" r="5"/>
+  </g>
+  <path fill="#b4632c" d="M0 41Q9 37 21 41V45H0Z"/>
+  </g>
+  <text transform="translate(10.5 97) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" data-fit="74" font-weight="800" fill="#b4541a">UNBOWED</text>
+  <text transform="translate(10.5 170) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7" data-fit="52" font-weight="500" fill="#406135">Wangari Maathai</text>
+
+# upgrade
+"9780593157527": |-
+  <rect y="0" width="20" height="203" fill="#203ffe"/>
+  <circle cx="10" cy="11" r="2" fill="#202433"/>
+  <circle cx="10" cy="22" r="2.42" fill="#202433"/>
+  <circle cx="10" cy="33" r="2.84" fill="#202433"/>
+  <circle cx="10" cy="44" r="3.26" fill="#202433"/>
+  <text transform="translate(10 105) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" data-fit="91" font-weight="800" fill="#f4e9c6">UPGRADE</text>
+  <text transform="translate(10 177) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7" data-fit="40" font-weight="500" fill="#fffdf5">Blake Crouch</text>
+
+# want
+"9781481489232": |-
+  <linearGradient id="want-signal" x2="0" y2="1">
+  <stop offset="0" stop-color="#081318"/>
+  <stop offset="0.5" stop-color="#0c2433"/>
+  <stop offset="1" stop-color="#041014"/>
+  </linearGradient>
+  <rect width="33" height="210" fill="url(#want-signal)"/>
+  <path d="M0 11h0" stroke="#ff97a2" stroke-width="1.4" opacity="0.3"/>
+  <path d="M0 13h13" stroke="#58d6e7" stroke-width="0.5" opacity="0.45"/>
+  <path d="M0 15h26" stroke="#58d6e7" stroke-width="0.5" opacity="0.6"/>
+  <path d="M0 17h7" stroke="#58d6e7" stroke-width="1.4" opacity="0.75"/>
+  <path d="M0 19h20" stroke="#ff97a2" stroke-width="0.5" opacity="0.8999999999999999"/>
+  <path d="M0 21h1" stroke="#58d6e7" stroke-width="0.5" opacity="0.3"/>
+  <path d="M0 23h14" stroke="#58d6e7" stroke-width="1.4" opacity="0.45"/>
+  <path d="M0 25h27" stroke="#58d6e7" stroke-width="0.5" opacity="0.6"/>
+  <path d="M0 27h8" stroke="#ff97a2" stroke-width="0.5" opacity="0.75"/>
+  <path d="M0 29h21" stroke="#58d6e7" stroke-width="1.4" opacity="0.8999999999999999"/>
+  <path d="M0 31h2" stroke="#58d6e7" stroke-width="0.5" opacity="0.3"/>
+  <path d="M0 33h15" stroke="#58d6e7" stroke-width="0.5" opacity="0.45"/>
+  <path d="M0 35h28" stroke="#ff97a2" stroke-width="1.4" opacity="0.6"/>
+  <path d="M0 37h9" stroke="#58d6e7" stroke-width="0.5" opacity="0.75"/>
+  <path d="M0 39h22" stroke="#58d6e7" stroke-width="0.5" opacity="0.8999999999999999"/>
+  <path d="M0 41h3" stroke="#58d6e7" stroke-width="1.4" opacity="0.3"/>
+  <path d="M0 43h16" stroke="#ff97a2" stroke-width="0.5" opacity="0.45"/>
+  <path d="M0 45h29" stroke="#58d6e7" stroke-width="0.5" opacity="0.6"/>
+  <path d="M0 47h10" stroke="#58d6e7" stroke-width="1.4" opacity="0.75"/>
+  <path d="M0 49h23" stroke="#58d6e7" stroke-width="0.5" opacity="0.8999999999999999"/>
+  <path d="M0 51h4" stroke="#ff97a2" stroke-width="0.5" opacity="0.3"/>
+  <path d="M0 53h17" stroke="#58d6e7" stroke-width="1.4" opacity="0.45"/>
+  <text transform="translate(15.4 107) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="27" letter-spacing="3" fill="#ff97a2">WANT</text>
+  <text transform="translate(17.6 106) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="27" letter-spacing="3" fill="#58d6e7">WANT</text>
+  <text transform="translate(16.5 106) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="27" letter-spacing="3" fill="#e0faff">WANT</text>
+  <path stroke="#58d6e7" d="M6 158H27"/>
+  <text transform="translate(16.5 184) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="300" font-size="5.6" letter-spacing="0.9" fill="#e0faff">CINDY PON</text>
+
+# who_gets_in_and_why
+"9781982116293": |-
+  <rect y="0" width="25" height="229" fill="#ffea30"/>
+  <text transform="translate(12.5 73) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Georgia, serif" font-size="17" data-fit="127" font-weight="800" fill="#a23227">WHO GETS IN AND WHY</text>
+  <rect y="151" width="25" height="2" fill="#17744d"/>
+  <text transform="translate(12.5 189) rotate(90)" dominant-baseline="central" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7" data-fit="54" font-weight="500" fill="#163e32">Jeffrey Selingo</text>

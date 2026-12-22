@@ -8,7 +8,14 @@ profile:
   align: left
   image: sam_prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info:
+  # more_info: >-
+  #   <style>
+  #     .profile:has(.profile-photo-caption) > figure { margin-bottom: 0.25rem; }
+  #     .profile > .more-info:has(.profile-photo-caption) { margin-top: 0; }
+  #   </style>
+  #   <p class="profile-photo-caption" style="margin-top: 0; text-align: center; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; line-height: 1.3;">
+  #     &lt;a person rides an escalator under colorful lights&gt;
+  #   </p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

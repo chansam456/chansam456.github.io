@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book Spine Designer"
+  short_description: "Design bespoke SVG spines from original book covers"
+  default_prompt: "Use $book-spine-designer to design and preview a new book spine for my shelf."
