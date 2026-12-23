@@ -17,6 +17,7 @@ warnings = []
 warnings << "Check original cover path" unless cover.start_with?("https://", "http://") || File.file?(cover)
 warnings << "Find edition dimensions before finalizing" unless %w[height width].all? { |k| data[k].to_f.positive? }
 warnings << "Verify palette against actual image" if %w[paper ink accent].any? { |k| !data[k].to_s.match?(/\A[0-9a-f]{6}\z/i) }
+warnings << "Set main_color from the finished spine" unless data["main_color"].to_s.match?(/\A[0-9a-f]{6}\z/)
 title = book.fetch("title")
 row = [key, *data.values_at("height", "width", "paper", "ink", "accent"), title.split(": ").first, book.fetch("author"), cover]
-puts JSON.pretty_generate({isbn: isbn, title: title, collection_row: row, warnings: warnings})
+puts JSON.pretty_generate({isbn: isbn, main_color: data["main_color"], title: title, collection_row: row, warnings: warnings})

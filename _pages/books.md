@@ -30,6 +30,18 @@ collection: books
   .shelf-views button, .reading-shelf .shelf-search { width: 2rem; height: 2rem; border-radius: 7px; }
   .shelf-views button[aria-pressed="true"] { background: var(--global-bg-color, white); box-shadow: 0 1px 4px #0002; }
   .shelf-filters { gap: 1.3rem; overflow-x: auto; white-space: nowrap; margin-bottom: 1.25rem; }
+  .shelf-filters { flex-wrap: wrap; row-gap: .25rem; }
+  .shelf-sort { margin-left: auto; white-space: nowrap; }
+  .shelf-sort::before {
+    content: '';
+    display: inline-block;
+    width: .8em;
+    height: .8em;
+    margin-right: .35em;
+    border-radius: 50%;
+    background: conic-gradient(#ef5044, #ffd34a, #59bb71, #459cee, #a564de, #ef5044);
+  }
+  .shelf-sort[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .25em; }
   .shelf-sections section + section { margin-top: 1.4rem; }
   .reading-shelf h2 { font-size: 1.1rem; font-weight: 600; margin: 0; letter-spacing: -.045em; }
   .shelf-row {
@@ -120,6 +132,7 @@ collection: books
       {% for category in categories %}
         <button data-category="{{ category.name | escape }}" aria-pressed="false">{{ category.name | escape }}<sup>{{ category.size }}</sup></button>
       {% endfor %}
+      <button class="shelf-sort" aria-pressed="false">Sort by color</button>
     </div>
     <div class="shelf-sections">
     {% assign sections = 'To Read,Read,In Progress' | split: ',' %}
@@ -146,7 +159,7 @@ collection: books
               {% assign escaped_cover = cover | escape %}
               <a class="shelf-book{% unless art %} cover-only{% endunless %}"
                 style="--height: {{ spine.height | default: 210 }}; --width: {{ spine.width | default: 22 }};"
-                href="{{ book.url | relative_url }}" data-category="{{ book.shelf_section | escape }}" aria-label="{{ label | escape }}">
+                href="{{ book.url | relative_url }}" data-color="{{ spine.main_color | escape }}" data-category="{{ book.shelf_section | escape }}" aria-label="{{ label | escape }}">
                 {% if art %}
                   <svg class="shelf-spine" aria-hidden="true" viewBox="0 0 {{ spine.width }} {{ spine.height }}">{{ art | replace: '__COVER__', escaped_cover | strip_newlines }}</svg>
                 {% endif %}
@@ -187,6 +200,36 @@ collection: books
     const books = shelf.querySelectorAll('.shelf-book');
     const views = shelf.querySelectorAll('.shelf-views button');
     const tabs = shelf.querySelectorAll('.shelf-tab');
+
+    // Follow the color wheel, then light-to-dark neutrals and unknown colors.
+    function colorOrder(hex) {
+      if (!/^[0-9a-f]{6}$/i.test(hex)) return Infinity;
+      const [r, g, b] = hex.match(/../g).map(pair => parseInt(pair, 16));
+      const high = Math.max(r, g, b);
+      const low = Math.min(r, g, b);
+      const range = high - low;
+      const lightness = (high + low) / 510;
+      if (range < 25) return 360 + (1 - lightness);
+      const sector = high === r ? (g - b) / range
+        : high === g ? 2 + (b - r) / range : 4 + (r - g) / range;
+      // Group nearby hues and order each group by lightness.
+      return Math.round((sector * 60 + 360) / 15) % 24 * 15 + (1 - lightness);
+    }
+
+    const colorToggle = shelf.querySelector('.shelf-sort');
+    const orders = Array.from(shelf.querySelectorAll('.shelf-row'), row => {
+      const original = Array.from(row.children);
+      const byColor = original.slice().sort((a, b) => colorOrder(a.dataset.color) - colorOrder(b.dataset.color));
+      return { row, original, byColor };
+    });
+    colorToggle.addEventListener('click', () => {
+      const active = colorToggle.getAttribute('aria-pressed') !== 'true';
+      colorToggle.setAttribute('aria-pressed', String(active));
+      for (const { row, original, byColor } of orders) {
+        row.append(...(active ? byColor : original));
+        row.scrollLeft = 0;
+      }
+    });
 
     function selectTab(selected) {
       for (const tab of tabs) {

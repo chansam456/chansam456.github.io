@@ -1,8 +1,10 @@
+# main_color is the dominant rendered spine color for shelf sorting (six hex digits).
 # Heights in mm, rounded to the nearest mm. Widths are approximate mm.
 # 2034 — https://www.thenile.com.au/books/james-stavridis/2034/9781984881274
 "9781984881274":
   height: 203
   width: 23
+  main_color: "14202b"
   paper: "162b43"
   ink: "fff4db"
   accent: "e95437"
@@ -11,6 +13,7 @@
 "9780544867598":
   height: 220
   width: 22
+  main_color: "132535"
   paper: "e1eef4"
   ink: "173046"
   accent: "3b809c"
@@ -19,6 +22,7 @@
 "9781984879707":
   height: 210
   width: 18
+  main_color: "204761"
   paper: "faf4e4"
   ink: "102f52"
   accent: "f69735"
@@ -27,6 +31,7 @@
 "9781250363626":
   height: 235
   width: 25
+  main_color: "f7a1ad"
   paper: "ed5746"
   ink: "25191a"
   accent: "f7c5bc"
@@ -35,6 +40,7 @@
 "9780399588198":
   height: 203
   width: 17
+  main_color: "305299"
   paper: "f5e7c7"
   ink: "202325"
   accent: "e59236"
@@ -43,6 +49,7 @@
 "9781835882702":
   height: 235
   width: 36
+  main_color: "302e2e"
   paper: "222932"
   ink: "ffffff"
   accent: "f68a27"
@@ -51,6 +58,7 @@
 "9781632861023":
   height: 208
   width: 19
+  main_color: "09080a"
   paper: "f8efdb"
   ink: "222321"
   accent: "e2462f"
@@ -59,6 +67,7 @@
 "9781481481960":
   height: 216
   width: 33
+  main_color: "ed5320"
   paper: "bb4931"
   ink: "fff7d9"
   accent: "392523"
@@ -67,6 +76,7 @@
 "9780063279032":
   height: 203
   width: 25
+  main_color: "fffdf5"
   paper: "f4c03b"
   ink: "201e19"
   accent: "c03929"
@@ -75,6 +85,7 @@
 "9781250235350":
   height: 236
   width: 36
+  main_color: "170f0b"
   paper: "243637"
   ink: "f8e5b5"
   accent: "eab263"
@@ -83,6 +94,7 @@
 "9781491953242":
   height: 231
   width: 10
+  main_color: "fffaf1"
   paper: "fafafa"
   ink: "222222"
   accent: "965488"
@@ -91,6 +103,7 @@
 "9781250811783":
   height: 244
   width: 28
+  main_color: "09263c"
   paper: "972a24"
   ink: "fbe8b9"
   accent: "f3b166"
@@ -99,6 +112,7 @@
 "9781529090215":
   height: 239
   width: 33
+  main_color: "f23c2b"
   paper: "132331"
   ink: "f4fbff"
   accent: "46c9da"
@@ -107,6 +121,7 @@
 "9780593297063":
   height: 238
   width: 29
+  main_color: "ec4e44"
   paper: "194d78"
   ink: "ffffff"
   accent: "a7d2e2"
@@ -115,6 +130,7 @@
 "9780385486804":
   height: 203
   width: 15
+  main_color: "ffffff"
   paper: "e1e7ed"
   ink: "1c3146"
   accent: "547089"
@@ -123,6 +139,7 @@
 "9780871403858":
   height: 185
   width: 16
+  main_color: "142912"
   paper: "f6ecd3"
   ink: "292616"
   accent: "91a362"
@@ -131,6 +148,7 @@
 "9780440000839":
   height: 236
   width: 29
+  main_color: "41973d"
   paper: "e9d7ab"
   ink: "33251e"
   accent: "a32129"
@@ -139,6 +157,7 @@
 "9781804090558":
   height: 216
   width: 19
+  main_color: "61a874"
   paper: "f0c44c"
   ink: "25201c"
   accent: "fff0b3"
@@ -147,6 +166,7 @@
 "9780062947505":
   height: 203
   width: 19
+  main_color: "318dc1"
   paper: "f9f6ed"
   ink: "192425"
   accent: "d24232"
@@ -155,6 +175,7 @@
 "9781788162593":
   height: 196
   width: 18
+  main_color: "fffef1"
   paper: "177983"
   ink: "fdf6e4"
   accent: "f7bd47"
@@ -163,6 +184,7 @@
 "9780262534291":
   height: 226
   width: 20
+  main_color: "637b96"
   paper: "263953"
   ink: "ffffff"
   accent: "83c1d0"
@@ -171,6 +193,7 @@
 "9780316274104":
   height: 244
   width: 32
+  main_color: "97b0cb"
   paper: "16181d"
   ink: "f6f3ed"
   accent: "d14f3f"
@@ -179,6 +202,7 @@
 "9780593655030":
   height: 242
   width: 33
+  main_color: "603814"
   paper: "f8f5ea"
   ink: "19334a"
   accent: "51a1c8"
@@ -187,6 +211,7 @@
 "9780062358363":
   height: 229
   width: 23
+  main_color: "ffffff"
   paper: "e85b3d"
   ink: "19191d"
   accent: "f8deb5"
@@ -195,6 +220,7 @@
 "9780743247542":
   height: 203
   width: 20
+  main_color: "deeff0"
   paper: "f9f9f5"
   ink: "292727"
   accent: "99978e"
@@ -203,6 +229,7 @@
 "9780743273565":
   height: 203
   width: 15
+  main_color: "20365c"
   paper: "12366d"
   ink: "fce5a6"
   accent: "e78b3e"
@@ -211,6 +238,7 @@
 "9780785291756":
   height: 236
   width: 20
+  main_color: "ca9883"
   paper: "0d6370"
   ink: "fff5dd"
   accent: "f8ad58"
@@ -219,6 +247,7 @@
 "9780765382030":
   height: 234
   width: 30
+  main_color: "324f90"
   paper: "202e32"
   ink: "e6e2cd"
   accent: "d35c32"
@@ -227,6 +256,7 @@
 "9780593727232":
   height: 203
   width: 19
+  main_color: "14191a"
   paper: "8ecac4"
   ink: "192726"
   accent: "f55b3a"
@@ -235,6 +265,7 @@
 "9780062469991":
   height: 203
   width: 23
+  main_color: "fffdf5"
   paper: "ffdf99"
   ink: "432732"
   accent: "f07360"
@@ -243,6 +274,7 @@
 "9781481457248":
   height: 208
   width: 25
+  main_color: "344486"
   paper: "25232a"
   ink: "f6eff1"
   accent: "af4562"
@@ -251,6 +283,7 @@
 "9780307275202":
   height: 204
   width: 21
+  main_color: "f9e7c1"
   paper: "f7edcc"
   ink: "263821"
   accent: "83a653"
@@ -259,6 +292,7 @@
 "9780593157527":
   height: 203
   width: 20
+  main_color: "203ffe"
   paper: "13151a"
   ink: "f5f7f5"
   accent: "e23e37"
@@ -267,6 +301,7 @@
 "9781481489232":
   height: 210
   width: 33
+  main_color: "0c2433"
   paper: "35576a"
   ink: "ffffff"
   accent: "75c4bc"
@@ -275,6 +310,7 @@
 "9781982116293":
   height: 229
   width: 25
+  main_color: "ffea30"
   paper: "f3f1e8"
   ink: "1c2e43"
   accent: "ce463e"
