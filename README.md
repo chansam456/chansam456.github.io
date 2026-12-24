@@ -1,5 +1,9 @@
 # Personal Website
 
+My site can be accessed from [this webpage](https://chansam456.github.io)
+
+## Credits
+
 Based on the template from [al-folio](https://github.com/alshedivat/al-folio)
 
 The reading page was inspired by @gwak190’s _책장_ (Bookshelf).
